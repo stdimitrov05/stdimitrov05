@@ -1,25 +1,58 @@
-<h1 align="center">Hi 👋, I'm Stdimitrov</h1>
-<h3 align="center">A passionate backend from Bulgaria</h3>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=200&section=header&text=Stanislav%20Dimitrov&fontSize=70&animation=fadeIn&fontAlignY=35" width="100%" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=stdimitrov05&label=Profile%20views&color=0e75b6&style=flat" alt="stdimitrov05" /> </p>
+  <h3>🚀 Senior Backend Developer | Infrastructure & Cloud Enthusiast</h3>
+  
+  <p align="center">
+    <img src="https://img.shields.io/badge/Experience-4%2B%20Years-0072ff?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Status-Senior-00c6ff?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Location-Bulgaria-white?style=for-the-badge&logo=googlemaps&logoColor=red" />
+  </p>
+</div>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=stdimitrov05&theme=monokai" alt="stdimitrov05" /></a> </p>
+---
 
-- 🌱 I’m currently learning **Phalcon, React js and ReactNative**
+### ⚡ Professional Brief
+Experienced **Senior Backend Developer** with a strong focus on high-performance systems and robust infrastructure. Expert in designing scalable environments and optimizing data retrieval.
 
-- 👯 I’m looking to collaborate on [Simona03](https://github.com/Simona03/)
+- 🏗️ **Core**: PHP (Laravel/Slim), Java, Python
+- 🔍 **Search Engine**: Specialist in Elasticsearch architecture
+- ☁️ **Infrastructure**: Proxmox virtualization & automated environment provisioning
+- 🛠️ **Fullstack**: Bridging backend logic with modern Svelte/React interfaces
 
-- 💬 Ask me about **Phalcon, Docker, Php**
+---
 
-- 📫 How to reach me **stdimitrov05@gmail.com**
+### 🛠️ Tech Stack & Ecosystem
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+| Category | Tools & Technologies |
+| :--- | :--- |
+| **Backend** | ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat-square&logo=laravel&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) |
+| **Databases** | ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat-square&logo=redis&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/elasticsearch-%23005571.svg?style=flat-square&logo=elasticsearch&logoColor=white) |
+| **Infrastructure** | ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=Proxmox&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
+| **Frontend** | ![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=flat-square&logo=svelte&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white) |
 
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=stdimitrov05&show_icons=true&locale=en&layout=compact&stroke=ffffff&background=1c1917&ring=ef4444&fire=ef4444&currStreakNum=ffffff&currStreakLabel=ef4444&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true&theme=monokai" alt="stdimitrov05" /></p>
+### 📊 Contribution Graph
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=stdimitrov05&theme=react-dark&bg_color=0d1117&hide_border=true&color=00c6ff&line=0072ff&point=ffffff&area=true&hide_title=true" width="100%" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=stdimitrov05&theme=monokai&show_icons=true&locale=en" alt="stdimitrov05" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=stdimitrov05&&theme=monokai" alt="stdimitrov05" /></p>
+### 📈 GitHub Metrics
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=stdimitrov05&theme=tokyonight" width="100%" />
+</p>
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=stdimitrov05&theme=tokyonight" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=stdimitrov05&theme=tokyonight" width="49%" />
+</p>
+
+---
+
+<div align="center">
+  <p>📫 Let's connect: <b>stdimitrov05@gmail.com</b></p>
+  <img src="https://komarev.com/ghpvc/?username=stdimitrov05&label=Profile%20views&color=0072ff&style=flat-square" />
+</div>
